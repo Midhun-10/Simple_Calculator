@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.calculator{
+    height: 100vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator>.outer{
+    height: 70%;
+    width: 25%;
+    background-color: #ccc;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 30px white;
+}
+
+.calculator>.outer>input{
+    height: 70px;
+    width: 100%;
+    border: 1px solid black;
+    outline: none;
+    margin-bottom: 3px;
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+    padding-left: 10px;
+}
+
+.calculator>.outer>.dial{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    height: calc(100% - 70px);
+}
+
+.calculator>.outer>.dial>#zero{
+    grid-column: span 2;
+}
+
+.calculator>.outer>.dial>button{
+    margin: 5px;
+    border-radius: 50%;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: hsl(39, 100%, 50%);
+    color: white;
+    cursor: pointer;
+}
+
+.calculator>.outer>.dial>button:hover{
+    background-color: hsl(39, 100%, 60%);
+}
+
+.calculator>.outer>.dial>button:active{
+    background-color: hsl(39, 100%, 80%);
+}
